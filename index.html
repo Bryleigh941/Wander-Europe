@@ -3,71 +3,188 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Wander Europe | Home</title>
-    <link rel="stylesheet" href="css/style.css" />
+    <title>EuroAccess Travel | Accessible European Journeys</title>
+    <link rel="stylesheet" href="assets/css/styles.css" />
   </head>
   <body>
+    <a href="#main-content">Skip to main content</a>
+
+    <nav aria-label="Primary Navigation">
+      <a href="index.html">EuroAccess Travel</a>
+      <button type="button" aria-expanded="false" aria-controls="primary-menu">
+        Menu
+      </button>
+      <ul id="primary-menu">
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="page2.html">Destinations</a></li>
+        <li><a href="page3.html">Itineraries</a></li>
+        <li><a href="page4.html">Travel Tips</a></li>
+        <li><a href="page5.html">Contact</a></li>
+      </ul>
+    </nav>
+
     <header>
-      <nav class="navbar">
-        <a href="index.html" class="logo">Wander Europe</a>
-        <ul class="nav-links">
-          <li><a href="index.html" class="active">Home</a></li>
-          <li><a href="destinations.html">Destinations</a></li>
-          <li><a href="itinerary.html">Itinerary</a></li>
-          <li><a href="tips.html">Travel Tips</a></li>
-          <li><a href="contact.html">Contact</a></li>
-        </ul>
-      </nav>
+      <h1>Explore Europe Without Barriers</h1>
+      <p>
+        Thoughtfully planned European vacations designed for comfort, cultural
+        richness, and full accessibility for travelers of all abilities.
+      </p>
     </header>
 
-    <main>
-      <section class="hero">
-        <h1>Explore the Best of Europe</h1>
-        <p>
-          Your guide to iconic cities, scenic train routes, and stress-free
-          planning.
-        </p>
-        <a href="destinations.html" class="btn">Start Exploring</a>
+    <main id="main-content">
+      <section aria-label="Featured Highlights Grid">
+        <h2>Why Travel Europe With Us?</h2>
+        <article>
+          <figure>
+            <img
+              src="assets/images/trains.jpg"
+              alt="Modern high-speed European train parked alongside a level boarding platform"
+              width="400"
+              height="250"
+            />
+            <figcaption>
+              Step-free rail connections across Western and Central Europe.
+            </figcaption>
+          </figure>
+          <h3>Seamless Rail Travel</h3>
+          <p>
+            Europe’s high-speed rail networks offer level boarding, dedicated
+            wheelchair spaces, and priority assistance at major stations.
+          </p>
+        </article>
+
+        <article>
+          <figure>
+            <img
+              src="assets/images/museums.jpg"
+              alt="Wide sunlit museum gallery with smooth marble floors and seating benches"
+              width="400"
+              height="250"
+            />
+            <figcaption>
+              World-class museums featuring elevators, tactile tours, and audio
+              guides.
+            </figcaption>
+          </figure>
+          <h3>Inclusive Cultural Sites</h3>
+          <p>
+            From the Louvre in Paris to the Rijksmuseum in Amsterdam, we
+            highlight venues with step-free routes, hearing loops, and
+            sensory-friendly hours.
+          </p>
+        </article>
+
+        <article>
+          <figure>
+            <img
+              src="assets/images/hotels.jpg"
+              alt="Spacious European boutique hotel room with wide doorways and natural light"
+              width="400"
+              height="250"
+            />
+            <figcaption>
+              Verified accessible accommodations in central historic districts.
+            </figcaption>
+          </figure>
+          <h3>Verified Accommodations</h3>
+          <p>
+            Every partner hotel is vetted for roll-in showers, elevator
+            dimensions, visual fire alarms, and proximity to accessible transit.
+          </p>
+        </article>
       </section>
 
-      <section class="highlights">
-        <h2>Featured Stops</h2>
-        <div class="card-grid">
-          <article class="card">
-            <img src="images/france.jpg" alt="Paris, France" />
-            <h3>Paris, France</h3>
-            <p>
-              World-class art museums, historic cafes, and iconic architecture.
-            </p>
-          </article>
-          <article class="card">
-            <img
-              src="images/rome.jpg"
-              alt="Ancient Roman Colosseum under a clear blue sky"
-            />
-            <h3>Rome, Italy</h3>
-            <p>
-              Walk through centuries of history and enjoy authentic Italian
-              cuisine.
-            </p>
-          </article>
-          <article class="card">
-            <img
-              src="images/spain.jpg"
-              alt="Colorful architecture in Park Guell, Barcelona"
-            />
-            <h3>Barcelona, Spain</h3>
-            <p>
-              Vibrant street life, Mediterranean beaches, and unique Gaudi
-              landmarks.
-            </p>
-          </article>
-        </div>
+      <section aria-labelledby="estimator-heading">
+        <h2 id="estimator-heading">Quick European Trip Budget Estimator</h2>
+        <p>
+          Use our interactive calculator to estimate your daily and total land
+          costs in Euros and US Dollars.
+        </p>
+        <form id="budget-form">
+          <label for="days">Number of Days (3 to 30):</label>
+          <input
+            type="number"
+            id="days"
+            name="days"
+            min="3"
+            max="30"
+            value="7"
+            required
+          />
+
+          <label for="style">Travel Comfort Tier:</label>
+          <select id="style" name="style">
+            <option value="160">
+              Standard Comfort (€160/day — 3-Star Accessible Hotels &amp;
+              Regional Trains)
+            </option>
+            <option value="280">
+              Deluxe Pace (€280/day — 4-Star Central Hotels, High-Speed Rail
+              &amp; Guided Tours)
+            </option>
+            <option value="450">
+              Luxury Private (€450/day — 5-Star Suites, Private Accessible
+              Transfers &amp; Dining)
+            </option>
+          </select>
+
+          <button type="submit">Calculate Estimate</button>
+          <output id="budget-output" aria-live="polite"></output>
+        </form>
       </section>
     </main>
 
     <footer>
-      <p>&copy; 2026 Wander Europe Travel Guide. All rights reserved.</p>
+      <section>
+        <h2>EuroAccess Travel</h2>
+        <p>
+          Committed to WCAG 2.1 AA digital accessibility and barrier-free
+          European adventures for adults of all abilities.
+        </p>
+      </section>
+      <section>
+        <h2>Site Map</h2>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="destinations.html">Destinations</a></li>
+          <li><a href="itineraries.html">Itineraries</a></li>
+          <li><a href="tips.html">Travel Tips</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </section>
+      <section>
+        <h2>Accessibility Support</h2>
+        <p>
+          Need assistance planning? Call us toll-free at
+          <a href="tel:+18005550199">1-800-555-0199</a> (TTY/Relay friendly).
+        </p>
+      </section>
     </footer>
+
+    <script>
+      // Mobile Navigation Toggle
+      const menuBtn = document.querySelector("nav button");
+      const navList = document.querySelector("nav ul");
+
+      menuBtn.addEventListener("click", () => {
+        const isExpanded = menuBtn.getAttribute("aria-expanded") === "true";
+        menuBtn.setAttribute("aria-expanded", String(!isExpanded));
+        navList.setAttribute("data-open", String(!isExpanded));
+      });
+
+      // Budget Estimator Logic
+      const budgetForm = document.getElementById("budget-form");
+      const budgetOutput = document.getElementById("budget-output");
+
+      budgetForm.addEventListener("submit", (event) => {
+        event.preventDefault();
+        const days = Number(document.getElementById("days").value);
+        const dailyRate = Number(document.getElementById("style").value);
+        const totalEur = days * dailyRate;
+        const totalUsd = Math.round(totalEur * 1.09);
+
+        budgetOutput.textContent = `Estimated Total for ${days} days: €${totalEur.toLocaleString()} EUR (approx. $${totalUsd.toLocaleString()} USD), excluding international airfare.`;
+      });
+    </script>
   </body>
 </html>
